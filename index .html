@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مطعم الذوق الأصيل</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Cairo', sans-serif;
+    }
+
+    body {
+      background-color: #0f0f0f;
+      color: #f5f5f5;
+      line-height: 1.8;
+    }
+
+    /* NAVBAR */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      backdrop-filter: blur(10px);
+      padding: 15px 0;
+      text-align: center;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #f5c16c;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+    }
+
+    /* HERO */
+    header {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)),
+      url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      color: #f5c16c;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      color: #eee;
+    }
+
+    .hero-btn {
+      background: #f5c16c;
+      color: #000;
+      padding: 15px 40px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .hero-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(245,193,108,0.4);
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 100px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 50px;
+      color: #f5c16c;
+    }
+
+    /* ABOUT */
+    .about {
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.1rem;
+    }
+
+    /* MENU */
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card h3 {
+      color: #f5c16c;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      margin-top: 15px;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    /* CONTACT */
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      margin: 10px 0;
+    }
+
+    .whatsapp {
+      display: inline-block;
+      margin-top: 25px;
+      background: #25d366;
+      color: #000;
+      padding: 15px 35px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 30px;
+      color: #aaa;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#about">عن المطعم</a>
+    <a href="#menu">القائمة</a>
+    <a href="#contact">التواصل</a>
+  </nav>
+
+  <header id="home">
+    <div>
+      <h1>مطعم الذوق الأصيل</h1>
+      <p>تجربة فاخرة • نكهة مغربية • جودة لا تُنسى</p>
+      <a href="#contact" class="hero-btn">احجز طاولتك الآن</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>عن المطعم</h2>
+    <p class="about">
+      في مطعم الذوق الأصيل نُقدّم المطبخ المغربي في أبهى حلله،
+      باستخدام مكونات طازجة ووصفات تقليدية بروح عصرية،
+      لنمنحك تجربة تليق بذوقك.
+    </p>
+  </section>
+
+  <section id="menu">
+    <h2>قائمة الطعام</h2>
+    <div class="menu">
+      <div class="card">
+        <h3>طاجين لحم بالبرقوق</h3>
+        <p>لحم مغربي مطهو ببطء مع البرقوق واللوز</p>
+        <div class="price">80 درهم</div>
+      </div>
+      <div class="card">
+        <h3>كسكس ملكي</h3>
+        <p>سميد فاخر مع خضر موسمية ولحم مختار</p>
+        <div class="price">90 درهم</div>
+      </div>
+      <div class="card">
+        <h3>حريرة تقليدية</h3>
+        <p>شوربة مغربية غنية بالنكهات الأصيلة</p>
+        <div class="price">20 درهم</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>التواصل والحجز</h2>
+    <p>📍 الدار البيضاء – المغرب</p>
+    <p>📞 06 00 00 00 00</p>
+    <a class="whatsapp" href="https://wa.me/212600000000">احجز عبر واتساب</a>
+  </section>
+
+  <footer>
+    © 2026 مطعم الذوق الأصيل – جميع الحقوق محفوظة
+  </footer>
+
+</body>
+</html>
